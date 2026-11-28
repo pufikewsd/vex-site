@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173f37">
+  <meta name="description" content="VEX, RP-сервер в SCP: Secret Laboratory. Игровые плагины и кастомные роли для SCP:SL и Discord от 500 ₽.">
+  <title>VEX | Сервер SCP: Secret Laboratory</title>
+  <link rel="icon" type="image/svg+xml" href="/vex-site/static/vex.svg">
+  <link rel="stylesheet" href="/vex-site/static/site.css">
+  <link rel="stylesheet" href="/vex-site/static/tree.css">
+  <script src="/vex-site/static/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <div id="snowfall" aria-hidden="true" hidden></div>
+  <header class="mast">
+    <div class="wrap mast-row">
+      <a class="brand" href="/vex-site/" aria-label="VEX, на главную">
+        <span class="brand-mark"><img alt="" src="/vex-site/static/vex.svg" width="45" height="45"></span>
+        <span class="brand-type">
+          <span class="winter-cap" aria-hidden="true"><i></i></span>
+          <img alt="" src="/vex-site/static/wordmark.svg" width="63" height="18">
+        </span>
+      </a>
+      <nav aria-label="Разделы сайта">
+        <a href="/vex-site/#server">Сервер</a>
+        <a href="/vex-site/#plugins">Плагины</a>
+      </nav>
+      <div class="mast-tools">
+        <button class="snow-switch" type="button" role="switch" aria-checked="false" aria-controls="snowfall" hidden>
+          Снег <span aria-hidden="true"></span>
+        </button>
+        <a class="mast-action" href="/vex-site/#role">Донат</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section id="server" class="hero">
+  <div class="wrap hero-inner">
+    <span class="bauble" aria-hidden="true"></span>
+    <h1 class="hero-name"><span class="winter-cap" aria-hidden="true"><i></i></span><svg viewBox="-1 -2 180 50" role="img" aria-label="VEX"><use href="/vex-site/static/wordmark.svg#wordmark"/></svg></h1>
+    <div class="hero-copy">
+      <p>RP-сервер в <br>SCP: Secret Laboratory</p>
+      <div class="hero-actions">
+        <a class="button" href="#role">Выбрать роль</a>
+        <a class="text-link" href="#plugins">Плагины сервера</a>
+        <a class="text-link" href="#tree">Нарядить ёлку</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plugins" class="features wrap" aria-labelledby="plugins-title">
+  <h2 id="plugins-title">Плагины сервера</h2>
+  <div class="plugin-catalog">
+    <div class="plugin-tabs" role="tablist" aria-label="Разделы плагинов" hidden>
+      
+      <button type="button" role="tab" id="tab-scp" aria-controls="group-scp" aria-selected="true" tabindex="0">SCP-объекты<span class="count" aria-hidden="true">5</span></button>
+      
+      <button type="button" role="tab" id="tab-equipment" aria-controls="group-equipment" aria-selected="false" tabindex="-1">Снаряжение<span class="count" aria-hidden="true">5</span></button>
+      
+      <button type="button" role="tab" id="tab-facility" aria-controls="group-facility" aria-selected="false" tabindex="-1">Комплекс<span class="count" aria-hidden="true">4</span></button>
+      
+      <button type="button" role="tab" id="tab-comms" aria-controls="group-comms" aria-selected="false" tabindex="-1">Связь<span class="count" aria-hidden="true">4</span></button>
+      
+      <button type="button" role="tab" id="tab-squads" aria-controls="group-squads" aria-selected="false" tabindex="-1">Роли и отряды<span class="count" aria-hidden="true">4</span></button>
+      
+    </div>
+    <div class="plugin-pages">
+      
+      <section id="group-scp" class="plugin-page" aria-labelledby="title-scp">
+        <h3 id="title-scp">SCP-объекты</h3>
+        <div class="plugin-spread">
+          <article class="feature-note">
+            <h4>Кандалы для SCP-049</h4>
+            <p>Подойди к Доктору с кандалами и нажми кнопку использования. Повторное нажатие освободит его.</p>
+          </article>
+          <dl class="mechanics">
+            
+            <div class="mechanic"><dt>Очки SCRAMBLE</dt><dd>В этих очках лицо SCP-096 скрыто. Можно посмотреть в его сторону и не разозлить его.</dd></div>
+            
+            <div class="mechanic"><dt>Захват SCP-106</dt><dd>Старик может обездвижить жертву и утащить её в карманное измерение.</dd></div>
+            
+            <div class="mechanic"><dt>Ловушки SCP-066</dt><dd>За SCP-066 можно играть самому и расставлять ловушки.</dd></div>
+            
+            <div class="mechanic"><dt>Предметы SCP</dt><dd>В комплексе есть ключ SCP-005 и распылитель против SCP-008.</dd></div>
+            
+          </dl>
+        </div>
+      </section>
+      
+      <section id="group-equipment" class="plugin-page" aria-labelledby="title-equipment">
+        <h3 id="title-equipment">Снаряжение</h3>
+        <div class="plugin-spread">
+          <article class="feature-note">
+            <h4>Ранения и переломы</h4>
+            <p>Последствия зависят от места попадания. Перелом можно вылечить профессиональной аптечкой.</p>
+          </article>
+          <dl class="mechanics">
+            
+            <div class="mechanic"><dt>Обыск тел</dt><dd>Осмотри тело погибшего, чтобы забрать снаряжение. Само тело тоже можно перенести.</dd></div>
+            
+            <div class="mechanic"><dt>Гранаты</dt><dd>Отсчёт до взрыва начинается, как только выдернешь чеку, даже если граната ещё в руке.</dd></div>
+            
+            <div class="mechanic"><dt>Ночное видение</dt><dd>Прибор ночного видения помогает ориентироваться в тёмных коридорах.</dd></div>
+            
+            <div class="mechanic"><dt>Заградительная лента</dt><dd>Поперёк прохода можно натянуть ленту, чтобы обозначить оцепление.</dd></div>
+            
+          </dl>
+        </div>
+      </section>
+      
+      <section id="group-facility" class="plugin-page" aria-labelledby="title-facility">
+        <h3 id="title-facility">Комплекс</h3>
+        <div class="plugin-spread">
+          <article class="feature-note">
+            <h4>Взлом диспетчерской</h4>
+            <p>Если диспетчерскую взломали, починить её могут инженеры, охрана или МОГ.</p>
+          </article>
+          <dl class="mechanics">
+            
+            <div class="mechanic"><dt>Интерком</dt><dd>При взломе интеркома ключ-картой открываются двери и прибывает подкрепление Хаоса.</dd></div>
+            
+            <div class="mechanic"><dt>Блокировка КПП</dt><dd>По запросу можно заблокировать двери и перекрыть проход через КПП.</dd></div>
+            
+            <div class="mechanic"><dt>Видеонаблюдение</dt><dd>С пульта можно смотреть камеры комплекса. Отдельную камеру можно заблокировать.</dd></div>
+            
+          </dl>
+        </div>
+      </section>
+      
+      <section id="group-comms" class="plugin-page" aria-labelledby="title-comms">
+        <h3 id="title-comms">Связь</h3>
+        <div class="plugin-spread">
+          <article class="feature-note">
+            <h4>Переписка по КПК</h4>
+            <p>Войди в свой аккаунт на КПК и напиши напарнику. Команды мессенджера подскажет cpc help.</p>
+          </article>
+          <dl class="mechanics">
+            
+            <div class="mechanic"><dt>Рации</dt><dd>Рация работает на полную дальность, а её батарея не разряжается.</dd></div>
+            
+            <div class="mechanic"><dt>Голос SCP</dt><dd>Когда SCP говорит поблизости, его слышат и люди.</dd></div>
+            
+            <div class="mechanic"><dt>Объявления CASSIE</dt><dd>Объявления звучат на английском. Русский текст появится в субтитрах.</dd></div>
+            
+          </dl>
+        </div>
+      </section>
+      
+      <section id="group-squads" class="plugin-page" aria-labelledby="title-squads">
+        <h3 id="title-squads">Роли и отряды</h3>
+        <div class="plugin-spread">
+          <article class="feature-note">
+            <h4>Подклассы</h4>
+            <p>От подкласса зависит, с какими предметами ты начнёшь раунд.</p>
+          </article>
+          <dl class="mechanics">
+            
+            <div class="mechanic"><dt>Ню-7 «Удар молота»</dt><dd>На подкрепление можно вызвать до девяти бойцов Ню-7.</dd></div>
+            
+            <div class="mechanic"><dt>Ро-9 «Техподдержка»</dt><dd>Отряд можно вызвать отдельной клавишей. Перед повторным вызовом придётся подождать.</dd></div>
+            
+            <div class="mechanic"><dt>Заявки на подкрепление</dt><dd>Запрос на отряд попадает в очередь КИР. Там его могут одобрить или отклонить.</dd></div>
+            
+          </dl>
+        </div>
+      </section>
+      
+    </div>
+  </div>
+</section>
+
+<section id="role" class="catalog wrap">
+  <h2>Кастомные роли</h2>
+  <p class="intro">Цена зависит от сложности роли. Точную сумму согласуем до оплаты.</p>
+  <div class="role-list">
+    
+    <article class="role-card card-sl">
+      <div class="role-copy">
+        <h3>Роль в SCP:SL</h3>
+        <p>Придумай персонажа и выбери снаряжение, с которым он начнёт раунд.</p>
+      </div>
+      <div class="role-action">
+        <p class="price"><small>от</small> 500 ₽</p>
+        <a class="order-link" href="https://vex-role-orders.idealheron2.chatgpt.site/?platform=sl">Заказать роль в игре</a>
+      </div>
+    </article>
+    
+    <article class="role-card card-discord">
+      <div class="role-copy">
+        <h3>Роль в Discord</h3>
+        <p>Выбери название роли и цвет своего ника.</p>
+      </div>
+      <div class="role-action">
+        <p class="price"><small>от</small> 500 ₽</p>
+        <a class="order-link" href="https://vex-role-orders.idealheron2.chatgpt.site/?platform=discord">Заказать роль в Discord</a>
+      </div>
+    </article>
+    
+  </div>
+</section>
+<section class="tree-section" id="tree" aria-labelledby="tree-title">
+  <div class="wrap tree-layout">
+    <div class="tree-tools">
+      <h2 id="tree-title">Новогодняя ёлка</h2>
+      <div class="tree-controls" hidden>
+        <p class="intro" id="tree-hint">Выбери игрушку и нажми на крючок. Чтобы заменить украшение, нажми прямо на него.</p>
+        <fieldset aria-describedby="tree-hint">
+          <legend class="tree-sr-only">Игрушки для ёлки</legend>
+          <div class="toy-box">
+            
+            <label class="toy-choice">
+              <input type="radio" name="tree-toy" value="drop" checked>
+              <span class="toy-label">
+                <img src="/vex-site/static/glass-bauble.svg" alt="">
+                
+                <span class="toy-name">Сосулька</span>
+              </span>
+            </label>
+            
+            <label class="toy-choice">
+              <input type="radio" name="tree-toy" value="bell" >
+              <span class="toy-label">
+                <svg aria-hidden="true" viewBox="0 0 40 48"><use href="/vex-site/static/tree-toys.svg#bell"/></svg>
+                <span class="toy-name">Колокольчик</span>
+              </span>
+            </label>
+            
+            <label class="toy-choice">
+              <input type="radio" name="tree-toy" value="candy" >
+              <span class="toy-label">
+                <svg aria-hidden="true" viewBox="0 0 40 48"><use href="/vex-site/static/tree-toys.svg#candy"/></svg>
+                <span class="toy-name">Леденец</span>
+              </span>
+            </label>
+            
+            <label class="toy-choice">
+              <input type="radio" name="tree-toy" value="star" >
+              <span class="toy-label">
+                <svg aria-hidden="true" viewBox="0 0 40 48"><use href="/vex-site/static/tree-toys.svg#star"/></svg>
+                <span class="toy-name">Звезда</span>
+              </span>
+            </label>
+            
+          </div>
+          <label class="toy-remove">
+            <input type="radio" name="tree-toy" value="empty">
+            <span>Снять с ветки</span>
+          </label>
+        </fieldset>
+        <fieldset class="tree-trim">
+          <legend class="tree-sr-only">Украшения вокруг ёлки</legend>
+          <label><input type="checkbox" value="lights" checked> Гирлянда с огоньками</label>
+          <label><input type="checkbox" value="tinsel"> Серебряная мишура</label>
+        </fieldset>
+        <p class="tree-storage">Украшения сохраняются в этом браузере.</p>
+        <span class="tree-sr-only" role="status"></span>
+      </div>
+      <noscript><p>Чтобы нарядить ёлку, включи JavaScript.</p></noscript>
+    </div>
+    <div class="tree-scene">
+      <div class="tree-board" role="group" aria-label="Ветки ёлки" data-toys="/vex-site/static/tree-toys.svg" data-drop="/vex-site/static/glass-bauble.svg"></div>
+    </div>
+  </div>
+</section>
+<script src="/vex-site/static/tree.js" defer></script>
+</main>
+  <footer><div class="wrap foot-row"><span>VEX</span><a href="/vex-site/#role">Кастомные роли</a></div></footer>
+</body>
+</html>

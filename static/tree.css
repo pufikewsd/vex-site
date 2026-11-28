@@ -1,0 +1,44 @@
+.tree-section { background: #e8eddf; border-block-start: 1px solid var(--line); }
+.tree-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 6vw, 85px); align-items: center; padding-block: clamp(32px, 5vw, 72px); }
+.tree-tools { container-type: inline-size; }
+.tree-tools h2 { color: var(--cover); }
+.tree-tools fieldset { margin-top: 24px; }
+.tree-tools .intro { max-width: 37ch; }
+.toy-box { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 430px; }
+.toy-choice { position: relative; cursor: pointer; border-top: 2px solid #998562; }
+.toy-choice input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.toy-label { position: relative; display: grid; justify-items: center; align-content: start; padding: 12px 3px 8px; gap: 6px; color: var(--ink); }
+.toy-label::before { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: 14px; background: #8f7954; }
+.toy-label img, .toy-label svg { width: 36px; height: 49px; }
+.toy-name { padding-bottom: 4px; border-bottom: 3px solid transparent; font-size: .85rem; line-height: 1.25; }
+.toy-choice input:checked + .toy-label .toy-name { font-weight: 700; border-color: var(--berry); }
+.toy-choice:hover .toy-name { text-decoration: underline; text-underline-offset: 3px; }
+.toy-choice input:focus-visible + .toy-label { outline: 3px solid var(--focus); outline-offset: -2px; }
+.toy-remove { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 6px; cursor: pointer; font-size: .9rem; }
+.toy-remove input { width: 16px; height: 16px; margin: 0; accent-color: var(--berry); }
+.toy-remove:hover span, .toy-remove input:checked + span { text-decoration: underline; text-underline-offset: 3px; }
+@container (max-width: 355px) {
+  .toy-box { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 6px; }
+}
+.tree-storage { font-size: .85rem; margin-top: 14px; color: var(--muted); }
+.tree-tools .tree-trim { display: flex; flex-wrap: wrap; gap: 0 18px; border-top: 1px solid #b8c2b0; margin-top: 8px; padding-top: 6px; }
+.tree-trim label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: .9rem; cursor: pointer; }
+.tree-trim input { margin: 0; width: 16px; height: 16px; accent-color: var(--cover); }
+.tree-scene { background: #f4f2e5; border: 1px solid #c5ccb6; border-radius: 16px; }
+.tree-board { width: min(100%, 420px); aspect-ratio: 360/390; position: relative; margin-inline: auto; background: url("holiday-fir.svg") center / contain no-repeat; }
+.tree-board.has-tinsel::before, .tree-board.has-lights::after { content: ""; position: absolute; inset: 0; background: center / contain no-repeat; pointer-events: none; }
+.tree-board.has-tinsel::before { background-image: url("tree-tinsel.svg"); }
+.tree-board.has-lights::after { background-image: url("tree-lights.svg"); }
+.branch-slot { position: absolute; z-index: 1; transform: translate(-50%, -50%); display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; padding: 0; background: transparent; cursor: pointer; }
+.branch-slot img, .branch-slot svg { display: block; pointer-events: none; width: 29px; height: 34px; }
+.branch-slot img { height: 35px; }
+.branch-slot:empty::after { content: ""; width: 10px; height: 15px; border: 2px solid #f2d28f; border-right-color: transparent; border-radius: 60% 42% 60% 50%; transform: rotate(23deg); }
+.branch-slot:hover, .branch-slot:focus-visible { background: #ffedc52e; }
+.branch-slot:focus-visible { outline: 2px solid white; outline-offset: 0; }
+.tree-sr-only { position: absolute; margin: -1px; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 700px) {
+  .tree-layout { grid-template-columns: 1fr; gap: 18px; }
+  .tree-tools fieldset { margin-top: 16px; }
+  .tree-tools .intro, .toy-box { max-width: none; }
+  .tree-storage { margin-top: 5px; }
+}

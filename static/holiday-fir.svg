@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390">
+  <defs>
+    <g id="bough">
+      <path d="M-4-5Q10-5 22-10l-3 9q9-2 19-13l-3 12q11-3 21-16l-3 14q13-7 22-21l-3 17q9-4 22-15l-5 16q13-4 26-14l-7 12 10-4q-7 12-19 20l5-1q-11 8-26 10l7-5q-12 6-25 6l6-5q-15 3-26-1l8-2q-17 0-30-8l7 1Q6 8-4 1Z" transform="rotate(16)"/>
+      <g fill="none" stroke="#a4bb82" stroke-opacity=".5" stroke-linecap="round" transform="rotate(16)">
+        <path d="M13 1q34 16 82 4M37 8q6-5 13-15M60 9q7-5 16-17M84 8q8-4 16-12" stroke-width="1.15"/>
+        <path d="m32 6 6 7m13-5 8 7m12-6 8 4" stroke-width=".9"/>
+      </g>
+    </g>
+  </defs>
+  <ellipse cx="181" cy="366" rx="58" ry="6" fill="#a2ad94" opacity=".28"/>
+  <path d="M181 22c3 82-3 178-6 314h14c-4-136 1-225-7-314Z" fill="#715438"/>
+  <path d="m153 333 57-1-8 31q-19 6-40 0Z" fill="#ad654c"/>
+  <path d="m182 334 23-1-7 30q-6 2-15 2Z" fill="#995440"/>
+  <path d="m149 327 65-1-1 11-63 1Z" fill="#c37e5c"/>
+  <path d="M181 20q-9 30-21 45l9-1q-14 22-25 34l10-1q-19 29-29 39l13-3q-16 27-33 46l12-2q-19 31-34 44l14-3q-19 30-36 47l14-4-29 31q24 11 50 8l-6 4q28 6 52 1l-11 6q29 5 51 0 19 6 49 1l-8-4q27 4 52-3l-7-4q25 3 46-8l-26-27 11 2q-25-25-39-48l11 2q-25-28-38-52l11 3q-22-30-32-52l10 3q-18-26-27-47l8 1q-17-23-23-43Z" fill="#214e40"/>
+  <g fill="#205142">
+    <use href="#bough" transform="translate(179.0 275.0) scale(-1.293 1.293) rotate(-3)"/>
+    <use href="#bough" transform="translate(179.0 272.0) scale(1.284) rotate(5)"/>
+    <use href="#bough" transform="translate(179.0 277.0) rotate(35) scale(0.789 0.843)" fill="#397659"/>
+  </g>
+  <g fill="#29604c">
+    <use href="#bough" transform="translate(180.0 257.8) scale(-1.233 1.233) rotate(3)"/>
+    <use href="#bough" transform="translate(180.0 254.8) scale(1.181) rotate(-1)"/>
+    <use href="#bough" transform="translate(180.0 259.8) rotate(138) scale(0.753 0.803)" fill="#397659"/>
+  </g>
+  <g fill="#29634d">
+    <use href="#bough" transform="translate(180.7 240.6) scale(-1.164 1.164) rotate(-1)"/>
+    <use href="#bough" transform="translate(180.7 237.6) scale(1.190) rotate(3)"/>
+    <use href="#bough" transform="translate(180.7 242.6) rotate(35) scale(0.711 0.758)" fill="#397659"/>
+  </g>
+  <g fill="#326c52">
+    <use href="#bough" transform="translate(181.0 223.4) scale(-1.052 1.052) rotate(4)"/>
+    <use href="#bough" transform="translate(181.0 220.4) scale(1.026) rotate(-2)"/>
+    <use href="#bough" transform="translate(181.0 225.4) rotate(138) scale(0.642 0.685)" fill="#397659"/>
+  </g>
+  <g fill="#2e674d">
+    <use href="#bough" transform="translate(180.8 206.2) scale(-0.991 0.991) rotate(0)"/>
+    <use href="#bough" transform="translate(180.8 203.2) scale(0.983) rotate(2)"/>
+    <use href="#bough" transform="translate(180.8 208.2) rotate(35) scale(0.605 0.646)" fill="#397659"/>
+  </g>
+  <g fill="#205142">
+    <use href="#bough" transform="translate(180.2 189.0) scale(-0.888 0.888) rotate(-3)"/>
+    <use href="#bough" transform="translate(180.2 186.0) scale(0.836) rotate(5)"/>
+    <use href="#bough" transform="translate(180.2 191.0) rotate(138) scale(0.542 0.579)" fill="#397659"/>
+  </g>
+  <g fill="#29604c">
+    <use href="#bough" transform="translate(179.3 171.8) scale(-0.810 0.810) rotate(3)"/>
+    <use href="#bough" transform="translate(179.3 168.8) scale(0.836) rotate(-1)"/>
+    <use href="#bough" transform="translate(179.3 173.8) rotate(35) scale(0.495 0.528)" fill="#397659"/>
+  </g>
+  <g fill="#29634d">
+    <use href="#bough" transform="translate(178.3 154.6) scale(-0.741 0.741) rotate(-1)"/>
+    <use href="#bough" transform="translate(178.3 151.6) scale(0.716) rotate(3)"/>
+    <use href="#bough" transform="translate(178.3 156.6) rotate(138) scale(0.453 0.483)" fill="#397659"/>
+  </g>
+  <g fill="#326c52">
+    <use href="#bough" transform="translate(177.5 137.4) scale(-0.629 0.629) rotate(4)"/>
+    <use href="#bough" transform="translate(177.5 134.4) scale(0.621) rotate(-2)"/>
+    <use href="#bough" transform="translate(177.5 139.4) rotate(35) scale(0.384 0.410)" fill="#397659"/>
+  </g>
+  <g fill="#2e674d">
+    <use href="#bough" transform="translate(177.0 120.2) scale(-0.526 0.526) rotate(0)"/>
+    <use href="#bough" transform="translate(177.0 117.2) scale(0.474) rotate(2)"/>
+    <use href="#bough" transform="translate(177.0 122.2) rotate(138) scale(0.321 0.343)" fill="#397659"/>
+  </g>
+  <g fill="#205142">
+    <use href="#bough" transform="translate(177.1 103.0) scale(-0.440 0.440) rotate(-3)"/>
+    <use href="#bough" transform="translate(177.1 100.0) scale(0.466) rotate(5)"/>
+    <use href="#bough" transform="translate(177.1 105.0) rotate(35) scale(0.268 0.287)" fill="#397659"/>
+  </g>
+  <g fill="#29604c">
+    <use href="#bough" transform="translate(177.6 85.8) scale(-0.336 0.336) rotate(3)"/>
+    <use href="#bough" transform="translate(177.6 82.8) scale(0.310) rotate(-1)"/>
+    <use href="#bough" transform="translate(177.6 87.8) rotate(138) scale(0.205 0.219)" fill="#397659"/>
+  </g>
+  <g fill="#29634d">
+    <use href="#bough" transform="translate(178.4 68.6) scale(-0.250 0.250) rotate(-1)"/>
+    <use href="#bough" transform="translate(178.4 65.6) scale(0.241) rotate(3)"/>
+    <use href="#bough" transform="translate(178.4 70.6) rotate(35) scale(0.153 0.163)" fill="#397659"/>
+  </g>
+  <g fill="#326c52">
+    <use href="#bough" transform="translate(179.4 51.4) scale(-0.172 0.172) rotate(4)"/>
+    <use href="#bough" transform="translate(179.4 48.4) scale(0.121) rotate(-2)"/>
+    <use href="#bough" transform="translate(179.4 53.4) rotate(138) scale(0.105 0.112)" fill="#397659"/>
+  </g>
+  <g fill="#2e674d">
+    <use href="#bough" transform="translate(180.3 34.2) scale(-0.086 0.086) rotate(0)"/>
+    <use href="#bough" transform="translate(180.3 31.2) scale(0.112) rotate(2)"/>
+    <use href="#bough" transform="translate(180.3 36.2) rotate(35) scale(0.053 0.056)" fill="#397659"/>
+  </g>
+  <path d="M180 49q-3-12-11-19l7 3q-3-10-1-16l5 10 3-17q4 12 1 23l7-6q-2 10-11 22Z" fill="#387652"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390">
+  <defs><g id="bulb"><path d="M0 0v2" stroke="#364034" stroke-width="2"/><circle cy="5" r="5" fill="currentColor" opacity=".19"/><ellipse cy="4.8" rx="2.2" ry="3.3" fill="currentColor"/><circle cx="-.5" cy="4" r=".8" fill="#fff7d6"/></g></defs>
+  <path d="M158 76Q175 101 201 88" fill="none" stroke="#162d26" stroke-width="1.65"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(161.9 81.1) rotate(-13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(171.5 89.1) rotate(0)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(182.2 92.4) rotate(13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(194 90.9) rotate(-13)"/>
+  <path d="M138 123Q167 153 219 133" fill="none" stroke="#162d26" stroke-width="1.65"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(142.5 127.2) rotate(0)"/>
+  <use href="#bulb" color="#f99783" transform="translate(153.4 134.6) rotate(13)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(165.5 139.2) rotate(-13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(179 141) rotate(0)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(193.7 140) rotate(13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(209.7 136.2) rotate(-13)"/>
+  <path d="M117 173Q161 211 242 184" fill="none" stroke="#162d26" stroke-width="1.65"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(122.1 177.1) rotate(0)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(134.2 184.6) rotate(13)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(147.4 190.2) rotate(-13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(161.8 193.7) rotate(0)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(177.4 195.2) rotate(13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(194.1 194.6) rotate(-13)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(212 192) rotate(0)"/>
+  <use href="#bulb" color="#f99783" transform="translate(231 187.4) rotate(13)"/>
+  <path d="M89 222Q164 272 266 237" fill="none" stroke="#162d26" stroke-width="1.65"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(95.8 226.3) rotate(-13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(111.3 234.7) rotate(0)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(127.4 241.4) rotate(13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(144 246.4) rotate(-13)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(161.1 249.7) rotate(0)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(178.8 251.3) rotate(13)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(197 251.1) rotate(-13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(215.7 249.3) rotate(0)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(235 245.8) rotate(13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(254.9 240.6) rotate(-13)"/>
+  <path d="M59 274Q139 330 297 282" fill="none" stroke="#162d26" stroke-width="1.65"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(64.6 277.8) rotate(0)"/>
+  <use href="#bulb" color="#f99783" transform="translate(77.8 285.2) rotate(13)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(91.9 291.4) rotate(-13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(107 296.4) rotate(0)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(122.9 300.2) rotate(13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(139.8 302.7) rotate(-13)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(157.6 304) rotate(0)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(176.3 304) rotate(13)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(196 302.9) rotate(-13)"/>
+  <use href="#bulb" color="#f99783" transform="translate(216.5 300.5) rotate(0)"/>
+  <use href="#bulb" color="#a6dfcf" transform="translate(238 296.8) rotate(13)"/>
+  <use href="#bulb" color="#ffe8a0" transform="translate(260.4 292) rotate(-13)"/>
+  <use href="#bulb" color="#ffcc73" transform="translate(283.8 285.9) rotate(0)"/>
+</svg>
